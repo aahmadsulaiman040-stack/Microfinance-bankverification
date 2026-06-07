@@ -1,0 +1,90 @@
+ <html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bank Verification</title>
+
+<style>
+    body{
+        background-color: skyblue;
+        font-family: Arial, sans-serif;
+    }
+
+    h1{
+        color: blue;
+        text-align: center;
+    }
+
+    button{
+        color: red;
+        padding: 10px 20px;
+    }
+
+    form{
+        width: 300px;
+        margin: auto;
+    }
+
+    input{
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Bank Authentication Information (BAI)</h1>
+
+<p>
+    <strong>
+        Make sure you provide your bank details correctly in this form.
+    </strong>
+</p>
+
+<ol>
+    <li>Full Name</li>
+    <li>BVN Number</li>
+    <li>Account Number</li>
+    <li>NIN Number</li>
+    <li>Phone Number</li>
+    <li>Email Address</li>
+</ol>
+
+<form>
+    <center><strong>Fill This Form</strong></center>
+    <br>
+
+    <input type="text" name="first_name" placeholder="First Name">
+
+    <input type="text" name="surname" placeholder="Surname">
+
+    <input type="text" name="middle_name" placeholder="Middle Name">
+
+    <input type="text" name="bvn" placeholder="BVN Number">
+
+    <input type="text" name="account_number" placeholder="Account Number">
+
+    <input type="text" name="nin" placeholder="NIN Number">
+
+    <input type="tel" name="phone" placeholder="Phone Number">
+
+    <input type="email" name="email" placeholder="Email Address">
+
+    <center>
+        <button type="submit">Submit</button>
+    </center>
+</form>
+
+<h2 align="center">Three Processes to Follow</h2>
+
+<ul>
+    <li>Fill in your information correctly.</li>
+    <li>Enter the One-Time Password (OTP) promptly.</li>
+    <li>Verify all details before submitting.</li>
+</ul>
+
+</body>
+</html>
